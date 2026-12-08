@@ -1,0 +1,19 @@
+[project]
+name = "gen-ai"
+version = "0.1.0"
+description = "A funny AI chatbot built with Streamlit, LangChain and Google Gemini."
+readme = "README.md"
+authors = [
+    { name = "Sahil Vanjare", email = "sahilvanjare78@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-google-genai>=4.6.0",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
+]
+
+[tool.uv]
+# This is an application, not an installable package.
+package = false
